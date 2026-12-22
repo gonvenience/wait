@@ -8,7 +8,7 @@ require (
 	github.com/gonvenience/text v1.0.10
 	github.com/lucasb-eyer/go-colorful v1.4.1
 	github.com/onsi/ginkgo/v2 v2.38.0
-	github.com/onsi/gomega v1.46.0
+	github.com/onsi/gomega v1.47.0
 )
 
 require (
